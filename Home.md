@@ -7,8 +7,14 @@ Check the [Readme file](https://github.com/mlyczba/cetscoin/blob/master/README.m
 The download links include:
 
 Windows (64-bit)
+
 OSX El Capitan (10.11.x) - Needs Boost library 1.66
+
 OSX Yosemite (10.10.x) - Needs Boost library 1.66
+
 Ubuntu 16.04 (32-bit) - You need Boost library 1.58
+
 Ubuntu 16.04 (64-bit) - You need Boost library 1.58
+
 Ubuntu 14.04 (64-bit) - You need Boost library 1.55
+
