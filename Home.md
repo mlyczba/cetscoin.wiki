@@ -52,6 +52,8 @@ After you can start `simplewallet`. This will let you create a new wallet (G) or
 When you choose to (G)enerate a new wallet type the filename. E.g. `mywallet.bin` 
 You can protect it with password. If you don't want that just press [enter]. 2 files will be created inside the same folder. `mywallet.bin.wallet` and `mywallet.bin.address`. Backup both files! 
 
+Show your wallet address with this command: `address`.
+
 In you want to transfer 8.32 CETS to another wallet just type:
 ```
 transfer 1 cxpFHFRE7wbibRbPtWng4jQVZ6APgNLkdGHjQ6yefBiePRVMKGxC8yKZfQfVDNp4JEhSQdkyeDr8H2shoJZ9Wnv92KwpW9e3x 8.32
@@ -59,7 +61,7 @@ transfer 1 cxpFHFRE7wbibRbPtWng4jQVZ6APgNLkdGHjQ6yefBiePRVMKGxC8yKZfQfVDNp4JEhSQ
 
 Check your balance with: `balance` command.
 
-You can also mine your own CETS inside the wallet just by typing the command:
+You can also mine your own CETS inside the wallet just by typing this command:
 ```
 start_mining
 ```
