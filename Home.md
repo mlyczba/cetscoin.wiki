@@ -36,10 +36,11 @@ apt-get install libboost1.58-all-dev
 
 **OSX**
 
-Install Boost version 1.66
+Install Boost (at the time of writing) version 1.66
 ```
 brew install brew
 ```
+If version 1.66 is not your default, then find the 1.66 version by typing `brew search boost` and then locating the correct version. eg. `brew install boost@1.66`
 
 ## Staring the wallet
 
