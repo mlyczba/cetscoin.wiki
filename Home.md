@@ -56,6 +56,8 @@ In you want to transfer 8.32 CETS to another wallet just type:
 transfer 1 cxpFHFRE7wbibRbPtWng4jQVZ6APgNLkdGHjQ6yefBiePRVMKGxC8yKZfQfVDNp4JEhSQdkyeDr8H2shoJZ9Wnv92KwpW9e3x 8.32
 ```
 
+Check your balance with: `balance` command.
+
 You can also mine your own CETS inside the wallet just by typing the command:
 ```
 start_mining
