@@ -1,4 +1,4 @@
-Welcome to the CETScoin wiki!
+# Welcome to the CETScoin wiki!
 
 Check the Readme.md on the project page for how to compile CETScoin.
 
