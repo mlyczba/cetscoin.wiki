@@ -22,18 +22,36 @@ Ubuntu 14.04 (64-bit) - You need Boost library 1.55
 ### On Ubuntu and OSX you will need to preinstall Boost library.
 
 **Ubuntu**:
+Install Boost version 1.55 (on Ubuntu 14.04)
+```
+apt-get install libboost1.55-all-dev 
+```
 
+Install Boost version 1.58 (on Ubuntu 16.04)
 ```
 apt-get install libboost1.58-all-dev 
 ```
 
 **OSX**
 
+Install Boost version 1.66
 ```
 brew install brew
 ```
 
 ## Staring the wallet
 
-To start the wallet you will first need to run `cetscoind` inside terminal window. This will start to sync the blockchain.
+To start the wallet you will first need to run `cetscoind` inside a terminal window. This will start to sync the blockchain.
+On OSX and Ubuntu start with `./cetscoind`. On Windows just execute the cetscoind.exe
 
+After you can start `simplewallet`. This will let you create a new wallet (G) or open an existing one (O).
+
+When you choose to (G)enerate a new wallet type the filename. E.g. mywallet.bin 
+You can protect it with password. If you don't want that just press [enter]. 2 files will be created inside the same folder. mywallet.bin.wallet and mywallet.bin.address. Backup both files! 
+
+In you want to transfer 8.32 CETS to another wallet just type:
+```
+transfer 1 cxpFHFRE7wbibRbPtWng4jQVZ6APgNLkdGHjQ6yefBiePRVMKGxC8yKZfQfVDNp4JEhSQdkyeDr8H2shoJZ9Wnv92KwpW9e3x 8.32
+```
+
+You can also mine your own CETS inside the wallet just by typing the command `start_mining`. 
