@@ -41,8 +41,8 @@ brew install brew
 
 ## Staring the wallet
 
-To start the wallet you will first need to run `cetscoind` inside a terminal window. This will start to sync the blockchain.
-On OSX and Ubuntu start with `./cetscoind`. On Windows just execute the cetscoind.exe
+To start the wallet you will first need to run CETScoin Daemon inside a terminal window. This will start to sync the blockchain.
+On OSX and Ubuntu start with `./cetscoind`. On Windows just execute the `cetscoind.exe`
 
 After you can start `simplewallet`. This will let you create a new wallet (G) or open an existing one (O).
 
