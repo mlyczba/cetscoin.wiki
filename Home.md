@@ -32,3 +32,8 @@ apt-get install libboost1.58-all-dev
 ```
 brew install brew
 ```
+
+## Staring the wallet
+
+To start the wallet you will first need to run `cetscoind` inside terminal window. This will start to sync the blockchain.
+
