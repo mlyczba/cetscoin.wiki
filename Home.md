@@ -4,7 +4,7 @@ Check the [Readme file](https://github.com/mlyczba/cetscoin/blob/master/README.m
 
 [Download precompiled wallets](https://drive.google.com/drive/folders/1f71zMN2v6Wzp4oIGrXR7S4tZDQ9I2y_0)
 
-The download links include:
+The downloads link include:
 
 Windows (64-bit)
 
@@ -18,3 +18,17 @@ Ubuntu 16.04 (64-bit) - You need Boost library 1.58
 
 Ubuntu 14.04 (64-bit) - You need Boost library 1.55
 
+
+### On Ubuntu and OSX you will need to preinstall Boost library.
+
+**Ubuntu**:
+
+```
+apt-get install libboost1.58-all-dev 
+```
+
+**OSX**
+
+```
+brew install brew
+```
