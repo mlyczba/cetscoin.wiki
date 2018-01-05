@@ -46,8 +46,8 @@ On OSX and Ubuntu start with `./cetscoind`. On Windows just execute the cetscoin
 
 After you can start `simplewallet`. This will let you create a new wallet (G) or open an existing one (O).
 
-When you choose to (G)enerate a new wallet type the filename. E.g. mywallet.bin 
-You can protect it with password. If you don't want that just press [enter]. 2 files will be created inside the same folder. mywallet.bin.wallet and mywallet.bin.address. Backup both files! 
+When you choose to (G)enerate a new wallet type the filename. E.g. `mywallet.bin` 
+You can protect it with password. If you don't want that just press [enter]. 2 files will be created inside the same folder. `mywallet.bin.wallet` and `mywallet.bin.address`. Backup both files! 
 
 In you want to transfer 8.32 CETS to another wallet just type:
 ```
