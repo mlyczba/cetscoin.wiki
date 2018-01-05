@@ -1,0 +1,14 @@
+Welcome to the CETScoin wiki!
+
+Check the Readme.md on the project page for how to compile CETScoin.
+
+[Download precompiled wallets](https://drive.google.com/drive/folders/1f71zMN2v6Wzp4oIGrXR7S4tZDQ9I2y_0)
+
+The download links include:
+
+Windows (64-bit)
+OSX El Capitan (10.11.x) - Needs Boost library 1.66
+OSX Yosemite (10.10.x) - Needs Boost library 1.66
+Ubuntu 16.04 (32-bit) - You need Boost library 1.58
+Ubuntu 16.04 (64-bit) - You need Boost library 1.58
+Ubuntu 14.04 (64-bit) - You need Boost library 1.55
