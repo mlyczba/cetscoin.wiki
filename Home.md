@@ -1,6 +1,6 @@
 # Welcome to the CETScoin wiki!
 
-This is an experimental coin, created as a branch from [Cryptonote project](https://github.com/cryptonotefoundation/cryptonote). Use it to play around with cryptocurrencies and blockchains.
+This is an experimental coin, created as a branch from [Cryptonote project](https://github.com/cryptonotefoundation/cryptonote). Use it to play around with cryptocurrencies and blockchains. It uses the same technology as Monero and Bytecoin.
 
 Check the [Readme file](https://github.com/mlyczba/cetscoin/blob/master/README.md) on the project page for how to compile CETScoin.
 
