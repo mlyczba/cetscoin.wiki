@@ -1,6 +1,6 @@
 # Welcome to the CETScoin wiki!
 
-Check the Readme.md on the project page for how to compile CETScoin.
+Check the [Readme file](https://github.com/mlyczba/cetscoin/blob/master/README.md) on the project page for how to compile CETScoin.
 
 [Download precompiled wallets](https://drive.google.com/drive/folders/1f71zMN2v6Wzp4oIGrXR7S4tZDQ9I2y_0)
 
