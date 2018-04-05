@@ -65,3 +65,8 @@ You can also mine your own CETS inside the wallet just by typing this command:
 ```
 start_mining
 ```
+
+Staring daemon on Linux within a bash terminal session:
+```
+nohup ./cetscoind &
+```
